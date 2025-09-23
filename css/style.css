@@ -1,0 +1,634 @@
+/****** General ***********/
+
+* {
+    font-family: 'Raleway', sans-serif;
+}
+
+:root {
+    --main-color: #0065FC;
+    --main-bg-color: #F2F2F2;
+    --filter-bg-color: #DEEBFF;
+}
+
+.fa-solid {
+    color: var(--main-color);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    margin: 0
+}
+
+.main-container {
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    margin: 0 50px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.section-title {
+    margin: 0;
+    font-size: 24px;
+    font-family: Raleway;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px;
+
+}
+
+.card-title {
+    font-size: 0.9em;
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+
+.euro {
+    font-weight: 700;
+}
+
+.neutral-star {
+    color: var(--main-bg-color)
+}
+
+/******** Info group *****/
+
+.logo {
+    height: 19px;
+    padding-top: 30px;
+    margin-top: 0%;
+    margin-bottom: 5%;
+}
+
+.header {
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.navbar a {
+    color: #000;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 0px 0px;
+    margin-left: 68px;
+    height: 50px;
+    display: inline-block;
+    padding-top: 15px;
+}
+
+.navbar :hover {
+    color: #0065FC;
+    border-top: 2px solid #0065FC;
+
+}
+
+input {
+    border-radius: 0px 0px 0px 0px;
+    height: 49px;
+    padding: 15px 16px;
+    border-color: transparent;
+}
+
+.buttonrecherche {
+    border-radius: 0px 15px 15px 0px;
+    border: 1px solid var(--Blue, #0065FC);
+    background-color: #0065FC;
+    height: 49px;
+    padding: 15px 16px;
+    color: white;
+    font-weight: bold;
+}
+
+.buttonrecherchelg {
+    border-radius: 0px 15px 15px 0px;
+    border: 1px solid var(--Blue, #0065FC);
+    background-color: #0065FC;
+    height: 49px;
+    padding: 15px 16px;
+    color: white;
+    font-weight: bold;
+    display: none;
+}
+
+::placeholder {
+    font-weight: bold;
+    color: black;
+}
+
+.buttonlocation {
+    border-radius: 15px 0px 0px 15px;
+    border-color: transparent;
+    height: 49px;
+    padding: 20px 16px;
+
+}
+
+.filtre-section {
+    display: flex;
+}
+
+#titre-filtres {
+    padding-top: 35px;
+    margin-right: 5px;
+}
+
+.filtres {
+    display: flex;
+    height: 50px;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.Filtrestexicon {
+    border: 2px solid #F2F2F2;
+    border-radius: 20px;
+    display: flex;
+    gap: 10px;
+    padding: 4px 19px;
+    font-weight: bold;
+}
+
+.Filtrestexicon:hover {
+    background-color: #DEEBFF;
+    cursor: pointer;
+}
+
+.info {
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.infobordeur {
+    border: 2px solid #F2F2F2;
+    border-radius: 50%;
+    gap: 10px;
+    padding: 7px;
+    width: 15px;
+    height: 15px;
+}
+
+.fa-location-dot:before,
+.fa-map-marker-alt:before {
+    content: "\f3c5";
+    color: #000;
+    display: flex;
+    justify-content: center;
+}
+
+.fa-magnifying-glass:before,
+.fa-search:before {
+    content: "\f002";
+    color: #F2F2F2;
+}
+
+.fa-info:before {
+    content: "\f129";
+    display: flex;
+    justify-content: center;
+}
+
+/****** Hebergements ***********/
+
+
+.hebergementsTitle {
+    margin-bottom: 5%;
+    margin-top: 0%;
+}
+
+.hebergements {
+    width: 60%;
+}
+
+.hebergements-and-populaires {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hebergements-and-populaires section {
+    background-color: var(--main-bg-color);
+    border-radius: 20px;
+    padding: 2.5%;
+}
+
+.hebergementscards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 5px;
+    filter: drop-shadow(0px 3px 15px rgba(0, 0, 0, 0.1));
+    justify-content: space-around;
+}
+
+.hebergementscards .card {
+    width: 30%;
+    padding: 1%;
+    margin-bottom: 5%;
+    gap: 60px;
+    object-fit: cover;
+}
+
+.hebergementscards img {
+    width: 99%;
+    height: 124px;
+    border-radius: 20px 20px 0px 0px;
+    object-fit: cover;
+
+}
+
+.hebergementscards .card-content {
+    padding-left: 10px;
+    box-sizing: border-box;
+}
+
+
+.hebergementscards .card-rating {
+    margin-top: 5px;
+}
+
+
+.affichetitle {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+/****** Populaires ***********/
+.populaires {
+    width: 32%;
+}
+
+.populair-titre {
+    display: flex;
+}
+
+.populaires-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.populaires-cards .card {
+    display: flex;
+    margin-top: 33px;
+}
+
+.populaires-cards img {
+    width: 33%;
+    height: 136px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    object-fit: cover;
+}
+
+.populaires-cards .card-content {
+    width: 67%;
+    padding-left: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.populaires-cards .card-title {
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+
+.populaires-cards .card-subtitle {
+    margin: 0;
+}
+
+.populaires-cards .card-rating {
+    margin-bottom: 5px;
+}
+
+/****** Activités ******/
+
+.card-txt {
+height: 50px ;
+}
+
+.Activitestitle {
+    margin-bottom: 5%;
+    margin-top: 0%;
+}
+
+.Activites {
+    margin: 30px;
+}
+
+.Activitescard {
+    display: flex;
+    justify-content: space-around;
+}
+
+.Activitescard .card {
+    box-shadow: 0px 3px 15px 0px rgba(0, 0, 0, 0.10);
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0;
+    height: 85%;
+    width: 24%;
+}
+
+.Activitescard img {
+    width: 100%;
+    height: 380px;
+    border-radius: 20px 20px 0px 0px;
+    object-fit: cover;
+    display: flex;
+}
+
+
+.Activitescard .card-title {
+    margin: 20px 19px 20px 19px;
+}
+
+/******Footer******/
+
+.content {
+    padding-left: 20px;
+}
+
+.footertheme {
+    margin-top: 35px;
+    display: flex;
+    align-items: flex-start;
+    background-color: var(--main-bg-color);
+    width: 100%;
+    gap: 10%;
+}
+
+.footertheme .section-title {
+    margin-top: 15px;
+}
+
+.footertheme .liste {
+    list-style: none;
+    padding: 0;
+}
+
+.footertheme .liste li {
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+/* Le code ci-dessous correspond à la version responsive uniquement */
+
+/****** Media queries ***********/
+/* Medium devices (tablets, less/equal than 1024px) */
+@media (max-width: 1024px) {
+
+
+    .hebergements-and-populaires {
+        flex-direction: column;
+        margin: 0;
+        justify-content: center;
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    .hebergements {
+        width: 95%;
+        padding: 0 50px;
+    }
+
+    .populaires {
+        width: 95%;
+        margin-top: 50px;
+        justify-content: center;
+    }
+
+    .populaires-cards {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .populaires-cards a {
+        width: 30%;
+    }
+
+    .populaires-cards .card-title {
+        font-size: 14px;
+    }
+
+    .populaires-cards .card-subtitle {
+        font-size: 13px;
+    }
+
+    .Activitescard .card {
+        height: 100%;
+        width: 24%;
+    }
+
+    .Activitescard img {
+        height: 200px;
+    }
+
+
+    .buttonrecherchelg {
+        display: none;
+    }
+
+    .filtre-section {
+        display: block;
+    }
+
+    .card-title {
+        font-size: 0.8em;
+    }
+
+}
+
+
+/* Small devices (phones, less than 768px) */
+@media (max-width: 767.98px) {
+    /* ... */
+
+    .body {
+        display: flex;
+        width: 100%;
+    }
+
+    .main-container {
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        margin: 0;
+    }
+
+    .hebergementsTitle {
+
+        margin-left: 20px;
+    }
+
+    .populair-titre {
+
+        margin-left: 20px;
+    }
+
+    .header {
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    #titre-filtres {
+        padding-top: 20px;
+    }
+
+    .info {
+
+        margin-bottom: -30px;
+    }
+
+
+    .navbar a {
+
+        margin: 0;
+        display: inline-block;
+        width: 50%;
+
+    }
+
+    .navbar {
+
+        width: 100%;
+        display: flex;
+        text-align: center;
+    }
+
+    .navinfo {
+
+        padding: 20px;
+    }
+
+    .navbar a {
+        border-bottom: 2px solid #F2F2F2;
+        height: 30px;
+    }
+
+    .navbar a:hover {
+        border-top: none;
+        border-bottom: 2px solid #0065FC;
+    }
+
+    .filtres {
+
+        flex-wrap: wrap;
+        width: 100%;
+        margin-top: 20px;
+        margin-bottom: 40px;
+    }
+
+    .Filtrestexicon {
+
+        padding: 4px 6px;
+
+    }
+
+    .buttonrecherche {
+
+        display: none;
+    }
+
+    .buttonrecherchelg {
+        display: block;
+    }
+
+    .populaires-cards a {
+        width: 90%;
+        padding: 5%;
+    }
+
+    .populaires-cards .card {
+        margin-top: 0px;
+    }
+
+    .populaires-cards {
+        flex-direction: column;
+    }
+
+
+    .hebergements-and-populaires section {
+        padding: 0;
+    }
+
+    .hebergements-and-populaires {
+
+        flex-direction: column-reverse;
+    }
+
+    .hebergementscards {
+        width: 100%;
+        padding: 0;
+    }
+
+    .hebergementscards .card {
+        width: 90%;
+
+    }
+
+    #link-hebergement {
+        background: none;
+        padding: 0;
+    }
+
+    .Activitescard {
+        flex-direction: column;
+    }
+
+    .card-title {
+        font-size: 0.8em;
+    }
+
+    .Activitescard .card {
+        width: 100%;
+        margin-bottom: 10%;
+    }
+
+    .affichetitle {
+        opacity: 0;
+    }
+
+    #form {
+        display: flex;
+        margin-top: 30px;
+    }
+
+
+    .footertheme .hebergementsTitle {
+        margin-left: 0;
+    }
+
+    .footertheme {
+        flex-direction: column;
+
+    }
+}
